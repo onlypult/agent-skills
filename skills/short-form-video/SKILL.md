@@ -25,8 +25,8 @@ Each format has its own tool. Using plain `posts_create` for them posts a normal
 
 - `is_story`, `is_reels` and `is_shorts` are mutually exclusive in one post.
 - **Telegram Stories** publish only for a Telegram user or channel connected through MTProto. A bot account is rejected at publish time. Check the profile before promising it.
-- **Instagram trial Reels:** pass `platform_options.instagram.graduation_strategy` as `MANUAL` (graduate in the Instagram app) or `SS_PERFORMANCE` (graduate automatically if it performs well). Leave it out for a regular Reel.
-- **AI label** (AI info, Made with AI, AI disclosure): `platform_options.instagram.is_ai_generated` when `profiles_list` platform is `instagram_business` (any post type, including a Reel or Story). Facebook Page Reels: `platform_options.facebook.is_ai_generated` with `is_reels: true`. A legacy platform `instagram` and every other network return 400. Do not tell the user it was set when the API rejects it.
-- **YouTube:** `platform_options.youtube.privacy` is `public`, `unlisted` or `private`. Get `category` ids from `profiles_get_youtube_categories`.
-- **TikTok:** `privacy`, `disable_comment`, `disable_duet`, `disable_stitch` live in `platform_options.tiktok`.
+- **Instagram Reels:** pass `platform_options.instagram.graduation_strategy` as `MANUAL` (graduate in the Instagram app) or `SS_PERFORMANCE` (graduate automatically if it performs well) for a trial Reel; omit it for a regular Reel. Use `share_to_feed` to also share the Reel to the main feed.
+- **AI label** (AI info, Made with AI, AI disclosure): `platform_options.{platform}.is_ai_generated` on `instagram` (`instagram_business`, any post type including Reels and Stories), `facebook` (Page Reels with `is_reels: true`), `youtube`, `tiktok` (Direct Post), `threads`, and `twitter`. Legacy `instagram` and other networks return 400 — do not tell the user it was set when the API rejects it.
+- **YouTube:** `platform_options.youtube` supports `privacy` (`public`, `unlisted`, `private`), `category` (ids from `profiles_get_youtube_categories`), `is_made_for_kids`, `license` (`youtube` | `creativeCommon`), `tags`, and `hide_likes`.
+- **TikTok:** `platform_options.tiktok` supports `privacy`, `disable_comment`, `disable_duet`, `disable_stitch`, `has_commercial_content`, `has_own_commercial_content`, `has_third_party_commercial_content`, and `auto_add_music`.
 - `posts_limits` returns the media limits for the profile and the account's maximum upload size. Check it before uploading a large video.

@@ -1,8 +1,8 @@
 {
   "name": "onlypult",
   "displayName": "Onlypult",
-  "version": "0.1.0",
-  "description": "Schedule and publish social media posts, Stories, Reels and Shorts, fix failed posts and read analytics in Onlypult, from a conversation.",
+  "version": "0.2.0",
+  "description": "Schedule and publish social media posts, Stories, Reels and Shorts, fix failed posts, read analytics and manage Social Inbox in Onlypult, from a conversation.",
   "author": {
     "name": "Onlypult",
     "url": "https://onlypult.com"
@@ -15,6 +15,7 @@
     "scheduling",
     "content calendar",
     "analytics",
+    "social inbox",
     "instagram",
     "tiktok",
     "linkedin",

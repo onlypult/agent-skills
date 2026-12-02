@@ -1,6 +1,6 @@
 # Onlypult agent skills
 
-Skills and a ready MCP connection that teach AI agents (Claude Code, Cursor, Codex and others) how to work with [Onlypult](https://onlypult.com): schedule and publish posts, Stories, Reels and Shorts, fix failed posts, and read analytics.
+Skills and a ready MCP connection that teach AI agents (Claude Code, Cursor, Codex and others) how to work with [Onlypult](https://onlypult.com): schedule and publish posts, Stories, Reels and Shorts, fix failed posts, read analytics, and manage Social Inbox conversations.
 
 The MCP server is hosted at `https://mcp.onlypult.com/mcp`. This repository does not contain server code. It contains the **skills** that explain to an agent how to use its tools well, plus the plugin manifests that install both in one step.
 
@@ -20,6 +20,7 @@ The MCP server is hosted at `https://mcp.onlypult.com/mcp`. This repository does
 | [`best-time-to-post`](skills/best-time-to-post/SKILL.md) | Best days and hours from the engagement heatmap |
 | [`content-calendar`](skills/content-calendar/SKILL.md) | Plan and fill a week or month |
 | [`hashtag-sets`](skills/hashtag-sets/SKILL.md) | Manage and reuse saved hashtag sets |
+| [`social-inbox`](skills/social-inbox/SKILL.md) | Triage, read, annotate and reply to DMs, comments, mentions and GBP reviews |
 
 ## Install
 

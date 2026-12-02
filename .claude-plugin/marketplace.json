@@ -6,7 +6,7 @@
     {
       "name": "onlypult",
       "source": "./",
-      "description": "Schedule and publish social media posts, Stories, Reels and Shorts, fix failed posts and read analytics in Onlypult, from a conversation."
+      "description": "Schedule and publish social media posts, Stories, Reels and Shorts, fix failed posts, read analytics and manage Social Inbox in Onlypult, from a conversation."
     }
   ]
 }
